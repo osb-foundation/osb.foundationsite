@@ -8,5 +8,10 @@ npm run dev
 ## Build/validate
 npm run build
 
-## Deployment
-GitHub Actions deploys to GitHub Pages on push to main.
+## Design system
+Buttons: .btn, .btn-primary, .btn-secondary, .btn-tertiary.
+Modals: <dialog class="modal"> with .modal-content.
+Carousels: .carousel with .slide.active.
+
+## Content maintenance
+Update copy in index.html. Update OSLANG examples in modal-oslang carousel. Update milestones in CHANGELOG.md.
