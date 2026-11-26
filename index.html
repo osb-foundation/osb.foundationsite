@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSB Foundation</title>
+<meta name="description" content="OSB Foundation — Operating System, made Basic.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <img src="osb-logo.svg" alt="OSB Foundation logo" class="logo">
+  <nav aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#activity">Activity</a>
+    <a href="#links">Links</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <img src="osb-logo.svg" alt="OSB logo" class="hero-logo">
+  <h1>OSB. Operating System, made Basic.</h1>
+  <p>OSB Foundation is the organization behind OSB and OSLANG.</p>
+  <div class="cta">
+    <button data-modal="osb">Explore OSB</button>
+    <button data-modal="oslang">Explore OSLANG</button>
+  </div>
+</section>
+<section id="about">
+  <h2>About OSB Foundation</h2>
+  <p>OSB Foundation exists to advance operating systems, language design, and software engineering. It stewards the OSB operating system and the OSLANG language.</p>
+  <h3>Mission</h3><p>Make operating systems approachable and basic.</p>
+  <h3>Vision</h3><p>A multiplatform, microkernel-based OS with a DOS-inspired experience.</p>
+</section>
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="project-card" id="osb-card">
+    <h3>OSB</h3>
+    <p>Operating system project.</p>
+    <button data-modal="osb">Details</button>
+  </article>
+  <article class="project-card" id="oslang-card">
+    <h3>OSLANG</h3>
+    <p>Scripting language for OSB.</p>
+    <button data-modal="oslang">Details</button>
+  </article>
+</section>
+<section id="activity">
+  <h2>Activity</h2>
+  <p>Changelog and milestones tracked in CHANGELOG.md.</p>
+  <ul>
+    <li><a href="https://github.com/osb-foundation">GitHub Organization</a></li>
+    <li><a href="https://trello.com/b/uzVFZWqw/osb">Trello Board</a></li>
+  </ul>
+</section>
+<section id="links">
+  <h2>Links</h2>
+  <ul>
+    <li>OSB website: <span class="coming-soon">Coming soon</span></li>
+    <li>OSLANG website: <span class="coming-soon">Coming soon</span></li>
+    <li><a href="https://github.com/osb-foundation">GitHub Organization</a></li>
+    <li><a href="https://trello.com/b/uzVFZWqw/osb">Trello Board</a></li>
+  </ul>
+</section>
+</main>
+
+<!-- OSB Modal -->
+<dialog id="modal-osb" class="modal" aria-labelledby="osb-title">
+  <div class="modal-content">
+    <button class="close" data-close>Close</button>
+    <h2 id="osb-title">OSB Project</h2>
+    <div class="carousel" data-carousel="osb">
+      <button class="prev" aria-label="Previous">‹</button>
+      <div class="slides">
+        <div class="slide active">OSB screenshot placeholder</div>
+        <div class="slide">Architecture diagram placeholder</div>
+      </div>
+      <button class="next" aria-label="Next">›</button>
+    </div>
+    <h3>Description</h3><p>OSB is a 64-bit operating system with multiplatform ambitions.</p>
+    <h3>Features (implemented)</h3>
+    <ul><li>64-bit architecture (planned)</li><li>Microkernel (planned)</li></ul>
+    <h3>Planned / Experimental</h3>
+    <ul><li>ext4 filesystem support (planned)</li><li>DOS-inspired UX (design goal)</li></ul>
+  </div>
+</dialog>
+
+<!-- OSLANG Modal -->
+<dialog id="modal-oslang" class="modal" aria-labelledby="oslang-title">
+  <div class="modal-content">
+    <button class="close" data-close>Close</button>
+    <h2 id="oslang-title">OSLANG Project</h2>
+    <div class="carousel" data-carousel="oslang">
+      <button class="prev" aria-label="Previous">‹</button>
+      <div class="slides">
+        <div class="slide active"><pre><code>print "Hello, OSB!"</code></pre></div>
+        <div class="slide"><pre><code>class Animal\n  def speak()\n    print "..." \n  end\nend</code></pre></div>
+      </div>
+      <button class="next" aria-label="Next">›</button>
+    </div>
+    <h3>Description</h3><p>OSLANG is an approachable language influenced by Euphoria, BASIC, and Python, supporting OOP and inheritance.</p>
+  </div>
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>

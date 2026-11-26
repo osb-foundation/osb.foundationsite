@@ -1,0 +1,11 @@
+{
+  "name": "osb.foundationsite",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "node scripts/validate.js",
+    "validate": "node scripts/validate.js",
+    "lint": "node scripts/lint.js"
+  }
+}
