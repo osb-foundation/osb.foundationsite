@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OSB Foundation</title>
-<meta name="description" content="OSB Foundation — Operating System, made Basic.">
+<meta name="description" content="OSB Foundation — exploring operating-system and language technology.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
-  <img src="osb-logo.svg" alt="OSB Foundation logo" class="logo">
+  <a class="brand" href="#"><img src="osb-logo.svg" alt="OSB Foundation logo"><span>OSB Foundation</span></a>
   <nav aria-label="Primary">
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
@@ -21,42 +21,45 @@
 <section class="hero">
   <img src="osb-logo.svg" alt="OSB logo" class="hero-logo">
   <h1>OSB. Operating System, made Basic.</h1>
-  <p>OSB Foundation is the organization behind OSB and OSLANG.</p>
+  <p class="hero-sub">A foundation exploring operating-system architecture and programming-language design — building simpler, more approachable computing from the ground up.</p>
   <div class="cta">
-    <button data-modal="osb">Explore OSB</button>
-    <button data-modal="oslang">Explore OSLANG</button>
+    <button class="btn btn-primary" data-modal="osb">Explore OSB</button>
+    <button class="btn btn-secondary" data-modal="oslang">Explore OSLANG</button>
   </div>
 </section>
-<section id="about">
+<section id="about" class="section">
   <h2>About OSB Foundation</h2>
-  <p>OSB Foundation exists to advance operating systems, language design, and software engineering. It stewards the OSB operating system and the OSLANG language.</p>
-  <h3>Mission</h3><p>Make operating systems approachable and basic.</p>
-  <h3>Vision</h3><p>A multiplatform, microkernel-based OS with a DOS-inspired experience.</p>
+  <p>OSB Foundation is an organization dedicated to exploring and building software foundations, operating-system technology, and programming-language technology.</p>
+  <h3>Mission</h3><p>Make operating systems and software development more approachable, understandable, and hackable.</p>
+  <h3>Vision</h3><p>A multiplatform, microkernel-based OS with a DOS-inspired experience, paired with a language that grows with its users.</p>
+  <h3>Why we exist</h3><p>To connect system software and language design into one coherent engineering vision.</p>
 </section>
-<section id="projects">
+<section id="projects" class="section">
   <h2>Projects</h2>
-  <article class="project-card" id="osb-card">
-    <h3>OSB</h3>
-    <p>Operating system project.</p>
-    <button data-modal="osb">Details</button>
-  </article>
-  <article class="project-card" id="oslang-card">
-    <h3>OSLANG</h3>
-    <p>Scripting language for OSB.</p>
-    <button data-modal="oslang">Details</button>
-  </article>
+  <div class="grid">
+    <article class="card">
+      <h3>OSB</h3>
+      <p>An exploration of operating-system architecture and system software.</p>
+      <button class="btn btn-tertiary" data-modal="osb">Details</button>
+    </article>
+    <article class="card">
+      <h3>OSLANG</h3>
+      <p>A programming language designed to be approachable yet capable.</p>
+      <button class="btn btn-tertiary" data-modal="oslang">Details</button>
+    </article>
+  </div>
 </section>
-<section id="activity">
+<section id="activity" class="section">
   <h2>Activity</h2>
   <p>Changelog and milestones tracked in CHANGELOG.md.</p>
-  <ul>
+  <ul class="links">
     <li><a href="https://github.com/osb-foundation">GitHub Organization</a></li>
     <li><a href="https://trello.com/b/uzVFZWqw/osb">Trello Board</a></li>
   </ul>
 </section>
-<section id="links">
+<section id="links" class="section">
   <h2>Links</h2>
-  <ul>
+  <ul class="links">
     <li>OSB website: <span class="coming-soon">Coming soon</span></li>
     <li>OSLANG website: <span class="coming-soon">Coming soon</span></li>
     <li><a href="https://github.com/osb-foundation">GitHub Organization</a></li>
@@ -65,41 +68,58 @@
 </section>
 </main>
 
-<!-- OSB Modal -->
 <dialog id="modal-osb" class="modal" aria-labelledby="osb-title">
   <div class="modal-content">
-    <button class="close" data-close>Close</button>
-    <h2 id="osb-title">OSB Project</h2>
+    <header class="modal-header"><h2 id="osb-title">OSB Project</h2><button class="btn btn-tertiary close" data-close aria-label="Close">✕</button></header>
     <div class="carousel" data-carousel="osb">
-      <button class="prev" aria-label="Previous">‹</button>
+      <button class="carousel-btn prev" aria-label="Previous">‹</button>
       <div class="slides">
         <div class="slide active">OSB screenshot placeholder</div>
         <div class="slide">Architecture diagram placeholder</div>
       </div>
-      <button class="next" aria-label="Next">›</button>
+      <button class="carousel-btn next" aria-label="Next">›</button>
     </div>
-    <h3>Description</h3><p>OSB is a 64-bit operating system with multiplatform ambitions.</p>
-    <h3>Features (implemented)</h3>
-    <ul><li>64-bit architecture (planned)</li><li>Microkernel (planned)</li></ul>
-    <h3>Planned / Experimental</h3>
-    <ul><li>ext4 filesystem support (planned)</li><li>DOS-inspired UX (design goal)</li></ul>
+    <h3>Description</h3><p>OSB is a 64-bit operating system exploration with multiplatform ambitions.</p>
+    <h3>Implemented (current)</h3><ul><li>Kernel prototypes</li></ul>
+    <h3>Planned / Experimental</h3><ul><li>Microkernel architecture</li><li>ext4 filesystem support (planned)</li><li>DOS-inspired UX (design goal)</li></ul>
+    <footer class="modal-footer"><a class="btn btn-secondary" href="https://github.com/osb-foundation">GitHub</a></footer>
   </div>
 </dialog>
 
-<!-- OSLANG Modal -->
 <dialog id="modal-oslang" class="modal" aria-labelledby="oslang-title">
   <div class="modal-content">
-    <button class="close" data-close>Close</button>
-    <h2 id="oslang-title">OSLANG Project</h2>
+    <header class="modal-header"><h2 id="oslang-title">OSLANG Project</h2><button class="btn btn-tertiary close" data-close aria-label="Close">✕</button></header>
     <div class="carousel" data-carousel="oslang">
-      <button class="prev" aria-label="Previous">‹</button>
+      <button class="carousel-btn prev" aria-label="Previous">‹</button>
       <div class="slides">
-        <div class="slide active"><pre><code>print "Hello, OSB!"</code></pre></div>
-        <div class="slide"><pre><code>class Animal\n  def speak()\n    print "..." \n  end\nend</code></pre></div>
+        <div class="slide active"><pre><code>USING OSL.CONSOLE
+
+CLASS Animal
+    PUBLIC name
+    CONSTRUCTOR(n)
+        ME.name = n
+    END CONSTRUCTOR
+    FUNCTION Speak()
+        PRINT "Animal sound"
+    END FUNCTION
+END CLASS
+
+CLASS Dog : Animal
+    FUNCTION Speak()
+        PRINT "Woof! I am " + ME.name
+    END FUNCTION
+END CLASS
+
+FUNCTION MAIN()
+    d = NEW Dog("Rex")
+    d.Speak()
+END FUNCTION</code></pre></div>
       </div>
-      <button class="next" aria-label="Next">›</button>
+      <button class="carousel-btn next" aria-label="Next">›</button>
     </div>
-    <h3>Description</h3><p>OSLANG is an approachable language influenced by Euphoria, BASIC, and Python, supporting OOP and inheritance.</p>
+    <h3>Description</h3><p>OSLANG (v0.8) is an approachable language influenced by Euphoria, BASIC, and Python, supporting OOP and inheritance.</p>
+    <p>Demonstrates: classes, inheritance, constructors, methods, string concatenation.</p>
+    <footer class="modal-footer"><a class="btn btn-secondary" href="https://github.com/osb-foundation">GitHub</a></footer>
   </div>
 </dialog>
 
